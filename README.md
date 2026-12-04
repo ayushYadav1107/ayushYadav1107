@@ -12,7 +12,7 @@
 
 ## About
 
-I'm a **full-stack software engineer** and Computer Science (AI & ML) undergrad at **VIT Bhopal** (class of 2027, CGPA 8.67). I ship web apps end to end — typed React interfaces, secured REST APIs, relational schemas and containerized deploys — and I design **multi-agent LLM systems** on LangGraph and the Model Context Protocol.
+I'm a **full-stack software engineer** and Computer Science (AI & ML) undergrad at **VIT Bhopal** (class of 2027, CGPA 8.73). I ship web apps end to end — typed React interfaces, secured REST APIs, relational schemas and containerized deploys — and I design **multi-agent LLM systems** on LangGraph and the Model Context Protocol.
 
 - 🎯 **Looking for:** full-stack SDE roles (class of 2027)
 - 💼 **Recently:** Software Engineer Intern at **MP Online Limited**, Bhopal (Jul – Sep 2026) — built [TaskForge](https://github.com/ayushYadav1107/TaskForge)
