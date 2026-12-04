@@ -6,7 +6,7 @@
   <a href="https://ayush-yadav11.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-5B86FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/ayush-yadav-3a79b2293/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:iamayushyadav1107@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://drive.google.com/file/d/14TRmJAoKb2NuZiLkTxB_-AHk3QINLMLA/view?usp=sharing"><img src="https://img.shields.io/badge/Résumé-PDF-18181B?style=for-the-badge&logo=googledrive&logoColor=white" alt="Résumé" /></a>
+  <a href="https://drive.google.com/file/d/1lbjChTnD6cctFFaI48PlMfXFFRyArG8Z/view?usp=sharing"><img src="https://img.shields.io/badge/Résumé-PDF-18181B?style=for-the-badge&logo=googledrive&logoColor=white" alt="Résumé" /></a>
   <a href="https://leetcode.com/u/Ayush1107/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 </p>
 
